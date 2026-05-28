@@ -1,0 +1,124 @@
+{
+  "keywords": [
+    {
+      "keyword": "신라면",
+      "slug": "shinramyun",
+      "variants": ["신라면이", "신라면을", "실라면"],
+      "manual_queries": ["신라면 먹방", "신라면 리뷰", "신라면 라면"]
+    },
+    {
+      "keyword": "생산량",
+      "slug": "production_volume",
+      "variants": ["생산량"],
+      "manual_queries": ["생산량", "생산량 증가", "생산량 감소", "생산량 분석"]
+    },
+    {
+      "keyword": "공권력",
+      "slug": "state_power",
+      "variants": ["공권력"],
+      "manual_queries": ["공권력", "공권력 논란", "공권력 행사"]
+    },
+    {
+      "keyword": "상견례",
+      "slug": "sanggyeollye",
+      "variants": ["상견네"],
+      "manual_queries": ["상견례 브이로그", "상견례 얘기", "상견례 준비"]
+    },
+    {
+      "keyword": "횡단로",
+      "slug": "crosswalk_road",
+      "variants": ["횡단노", "횡달로", "행단로", "헹단로", "흥단로", "흥단노"],
+      "manual_queries": ["횡단로", "횡단로 사고", "횡단로 건너", "횡단로 발음", "횡단로 운전"]
+    },
+    {
+      "keyword": "입원료",
+      "slug": "hospitalization_fee",
+      "variants": ["입원요", "이붠료", "입원뇨"],
+      "manual_queries": ["입원료", "입원료 보험", "입원료 병원비", "입원료 산정"]
+    },
+    {
+      "keyword": "온라인",
+      "slug": "online",
+      "variants": ["올라인"],
+      "manual_queries": ["온라인 수업", "온라인 쇼핑", "온라인으로"]
+    },
+    {
+      "keyword": "원룸",
+      "slug": "one_room",
+      "variants": ["월룸"],
+      "manual_queries": ["원룸 브이로그", "원룸 구하기", "원룸 투어", "원룸 자취"]
+    },
+    {
+      "keyword": "선릉",
+      "slug": "seolleung",
+      "variants": ["설릉", "선능"],
+      "manual_queries": ["선릉 맛집", "선릉역", "선릉 브이로그"]
+    },
+    {
+      "keyword": "대관령",
+      "slug": "daegwallyeong",
+      "variants": ["대괄령"],
+      "manual_queries": ["대관령 여행", "대관령 브이로그", "대관령 양떼목장"]
+    },
+    {
+      "keyword": "신라",
+      "slug": "silla",
+      "variants": ["실라"],
+      "manual_queries": ["신라 역사", "신라 시대", "신라 여행"]
+    },
+    {
+      "keyword": "논란",
+      "slug": "controversy",
+      "variants": ["노난"],
+      "manual_queries": ["논란", "논란 정리", "논란 이야기"]
+    },
+    {
+      "keyword": "언론",
+      "slug": "press_media",
+      "variants": ["얼론"],
+      "manual_queries": ["언론", "언론 이야기", "언론 보도"]
+    },
+    {
+      "keyword": "난리",
+      "slug": "uproar",
+      "variants": ["난리난", "난리남", "난리났다"],
+      "manual_queries": ["난리났다", "난리 난", "난리 브이로그"]
+    },
+    {
+      "keyword": "칼날",
+      "slug": "blade_edge",
+      "variants": ["칼랄"],
+      "manual_queries": ["칼날 리뷰", "칼날 교체", "칼날 관리"]
+    },
+    {
+      "keyword": "물놀이",
+      "slug": "water_play",
+      "variants": ["물로리"],
+      "manual_queries": ["물놀이 브이로그", "물놀이 여행", "물놀이 준비"]
+    },
+    {
+      "keyword": "달나라",
+      "slug": "moon_country",
+      "variants": ["달라라"],
+      "manual_queries": ["달나라", "달나라 이야기", "달나라 노래"]
+    },
+    {
+      "keyword": "노근리",
+      "slug": "nogeunri",
+      "variants": ["노근니"],
+      "manual_queries": ["노근리", "노근리 사건", "노근리 이야기"]
+    },
+    {
+      "keyword": "음운론",
+      "slug": "phonology",
+      "variants": ["음울론", "음운논", "음문론", "으문론", "음음론", "음문"],
+      "manual_queries": ["음운론", "음운론 강의", "음운론 공부"]
+    },
+    {
+      "keyword": "무한리필",
+      "slug": "unlimited_refill",
+      "variants": ["무한 리필", "무한리", "무알리"],
+      "manual_queries": ["무한리필 먹방", "무한 리필 맛집", "무한리필 후기", "무한리필 갔는데"]
+    }
+  ]
+}

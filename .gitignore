@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.venv/
+.uv-cache/
+.numba-cache/
+
+# Runtime outputs
+data/
+tmp/
+tmp_*/
+logs/
+reports/
+
+# Audio/video artifacts
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.mp4
+*.webm
+
+# Local secrets
+hf_token.txt
+.env
+*.token
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

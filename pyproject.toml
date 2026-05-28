@@ -1,0 +1,26 @@
+[project]
+name = "youtube-extractor"
+version = "0.1.0"
+description = "Local ASR-verified YouTube keyword utterance collector for Korean speech snippets."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pandas",
+  "pyarrow",
+  "numpy",
+  "scipy",
+  "matplotlib",
+  "librosa",
+  "soundfile",
+  "yt-dlp",
+  "faster-whisper",
+  "imageio-ffmpeg",
+  "webvtt-py",
+  "rapidfuzz",
+  "webrtcvad-wheels",
+  "scrapling[fetchers]",
+  "scikit-learn",
+]
+
+[tool.py_compile]
+paths = ["src"]

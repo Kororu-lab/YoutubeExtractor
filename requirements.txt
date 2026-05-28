@@ -1,0 +1,15 @@
+pandas
+pyarrow
+numpy
+scipy
+matplotlib
+librosa
+soundfile
+yt-dlp
+faster-whisper
+imageio-ffmpeg
+webvtt-py
+rapidfuzz
+webrtcvad-wheels
+scrapling[fetchers]
+scikit-learn
