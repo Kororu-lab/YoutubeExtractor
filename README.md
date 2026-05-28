@@ -49,6 +49,14 @@ Recover a focused cue with local ASR when the normal VAD pass misses it:
 python src\47_youtube_keyword_caption_asr_recover.py --run-root data\youtube\keywords2\crosswalk_road\v1 --video-id VIDEO_ID --asr-model medium --pad 8 --no-vad
 ```
 
+Build a standalone demo/audit HTML for a collected keyword:
+
+```powershell
+python src\48_make_demo_html.py --run-root data\youtube\keywords2\water_play\v1 --accepted-only
+```
+
+The demo HTML embeds target audio, context audio, and spectrogram images as base64 by default, so it remains viewable when copied away from the runtime folder. Use `--link-media` if you prefer smaller HTML files with local file links.
+
 ## Output Layout
 
 Runtime data is written under:
@@ -64,6 +72,7 @@ Important outputs:
 - `manifests/audio_verified_keyword_candidates.parquet`
 - `manifests/accepted.parquet`
 - `capture_audio_verified/review.html`
+- `capture_audio_verified/demo.html`
 
 The repository ignores runtime data, audio, and token files by default.
 
